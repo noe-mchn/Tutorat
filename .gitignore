@@ -1,0 +1,50 @@
+# Visual Studio: caches and local user settings
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+
+# Build output (do not ignore SDL3/lib/x64 or SDL3/lib/x86)
+/x64/
+/x86/
+/ARM64/
+/TutoratGT1/x64/
+/TutoratGT1/x86/
+/TutoratGT1/ARM64/
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+
+# Compiler and linker intermediates
+*.obj
+*.pch
+*.ipch
+*.pdb
+*.idb
+*.ilk
+*.tlog/
+*.lastbuildstate
+*.log
+*.recipe
+*.exe
+*.dll
+*.lib
+*.exp
+*.iobj
+*.ipdb
+
+# Keep the bundled SDL3 SDK required to build after cloning
+!/SDL3/**
+
+# Temporary files
+*.tmp
+*.bak
+*~
+Thumbs.db
+.DS_Store
